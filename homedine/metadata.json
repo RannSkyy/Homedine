@@ -1,0 +1,6 @@
+{
+  "name": "Homedine",
+  "description": "An enterprise-grade, eco-friendly kitchenware e-commerce platform featuring dual Customer Storefront and Admin Management Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
